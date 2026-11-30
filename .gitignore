@@ -1,0 +1,18 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+output_playlist_kmeans/
+hasil_playlist_kmeans.zip
+
+# Folder playlist anggota (data pribadi, terlalu besar)
+playlist_anggota/
+
+# File zip tidak perlu di-commit
+kaggle_spotify.zip
+kaggle_spotify.csv
+spotify_playlists_nizham.zip
+spotify_playlists_adit.zip
+spotify_playlists_tio.zip
+
+# Model yang besar
+*.joblib
