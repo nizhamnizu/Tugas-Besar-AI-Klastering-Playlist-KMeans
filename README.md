@@ -64,7 +64,6 @@ jupyter notebook klastering_playlist_spotify_pribadi.ipynb
 .
 ├── klastering_playlist_spotify_pribadi.ipynb  # notebook utama (k = 5, data Exportify)
 ├── dataset_playlist_pribadi.csv               # dataset bersih siap pakai (3.099 lagu)
-├── klastering_playlist_kmeans.ipynb           # arsip versi awal (100 lagu dummy, k = 3)
 ├── requirements.txt                           # dependensi Python
 ├── assets/                                    # grafik hasil klastering k = 5
 └── README.md
